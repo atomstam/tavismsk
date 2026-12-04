@@ -8,3 +8,9 @@
 .env
 .DS_Store
 /storage/credentials/*.json
+
+# local Node.js security tooling — ไม่ commit/push
+/scripts/freebsd_nodejs_sec_update.py
+/scripts/nodejs_sec_update.py
+/scripts/nodejs_sec_scan.py
+/scripts/__pycache__/
